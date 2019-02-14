@@ -1,7 +1,7 @@
 # Below are a list of task both required and optional.
 ### Undecided options are noted via "(?)".
 
-Search Engine:
+**Search Engine:**
 
 **Steps:**
 
