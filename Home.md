@@ -5,22 +5,22 @@
 
 **Steps:**
 
---PUBLIC REPO
+-[x]-PUBLIC REPO
 
---GitHub Name
+-[x]-GitHub Name
 
----Branch Name
+--[x]-Branch Name
 
---Variable Names
+-[x]-Variable Names
 
 
 **Options:**
 
 -GUI Options
 
---Java.awt(?)
+--Java.awt(x)
 
---Java.swing(?)
+--Java.swing(x)
 
 
 
