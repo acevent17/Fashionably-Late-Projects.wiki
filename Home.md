@@ -18,9 +18,9 @@
 
 -GUI Options
 
---Java.awt(x)
+-[x]-Java.awt
 
---Java.swing(x)
+-[x]-Java.swing
 
 
 
